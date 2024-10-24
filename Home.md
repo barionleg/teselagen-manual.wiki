@@ -1,4 +1,6 @@
-Welcome to the teselagen-manual wiki!
+[Welcome to the teselagen-manual wiki!
+](https://github.com/barionleg/teselagen-manual/wiki/)
+
 
 To do:
 

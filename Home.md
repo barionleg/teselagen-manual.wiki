@@ -1,6 +1,10 @@
 [Welcome to the teselagen-manual wiki!
 ](https://github.com/barionleg/teselagen-manual/wiki/)
 
+https://barionleg.github.io/teselagen-manual/www/chp/chp2/chp2_1.html
+
+![image](https://github.com/user-attachments/assets/baf51f60-2d0a-404e-93f4-fc180ba45384)
+
 
 To do:
 
